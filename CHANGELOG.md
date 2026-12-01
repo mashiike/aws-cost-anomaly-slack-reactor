@@ -7,6 +7,15 @@
 - Bump github.com/aws/aws-sdk-go-v2 from 1.41.7 to 1.42.1 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/186
 - Bump github.com/slack-go/slack from 0.26.0 to 0.27.0 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/185
 - Bump github.com/aws/smithy-go from 1.25.1 to 1.27.3 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/184
+- Bump the aws-sdk-go-v2 group across 1 directory with 7 updates by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/177
+
+## [v0.7.4](https://github.com/mashiike/aws-cost-anomaly-slack-reactor/compare/v0.7.3...v0.7.4) - 2026-12-01
+
+- Bump github.com/slack-go/slack from 0.23.1 to 0.26.0 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/181
+- Bump golang.org/x/image from 0.40.0 to 0.41.0 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/187
+- Bump github.com/aws/aws-sdk-go-v2 from 1.41.7 to 1.42.1 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/186
+- Bump github.com/slack-go/slack from 0.26.0 to 0.27.0 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/185
+- Bump github.com/aws/smithy-go from 1.25.1 to 1.27.3 by @dependabot[bot] in https://github.com/mashiike/aws-cost-anomaly-slack-reactor/pull/184
 
 ## [v0.7.4](https://github.com/mashiike/aws-cost-anomaly-slack-reactor/compare/v0.7.3...v0.7.4) - 2026-06-16
 
